@@ -1,0 +1,13 @@
+﻿  main.cpp
+C:\Users\nikolai\source\repos\morski shah\main.cpp(26,10): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\nikolai\source\repos\morski shah\main.cpp(513,12): warning C4473: 'scanf_s' : not enough arguments passed for format string
+C:\Users\nikolai\source\repos\morski shah\main.cpp(513,12): message : placeholders and their parameters expect 4 variadic arguments, but 3 were provided
+C:\Users\nikolai\source\repos\morski shah\main.cpp(513,12): message : the missing variadic argument 4 is required by format string '%c'
+C:\Users\nikolai\source\repos\morski shah\main.cpp(513,12): message : this argument is used as a buffer size
+C:\Users\nikolai\source\repos\morski shah\main.cpp(541,12): warning C4473: 'scanf_s' : not enough arguments passed for format string
+C:\Users\nikolai\source\repos\morski shah\main.cpp(541,12): message : placeholders and their parameters expect 4 variadic arguments, but 3 were provided
+C:\Users\nikolai\source\repos\morski shah\main.cpp(541,12): message : the missing variadic argument 4 is required by format string '%c'
+C:\Users\nikolai\source\repos\morski shah\main.cpp(541,12): message : this argument is used as a buffer size
+  morski shah.vcxproj -> C:\Users\nikolai\source\repos\morski shah\x64\Debug\morski shah.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
